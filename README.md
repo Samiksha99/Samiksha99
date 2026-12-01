@@ -3,8 +3,8 @@
 
 I am an enthusiastic Software Developer driven by curiosity and a passion for coding. My journey began with my first C++ program, and since then, I have been captivated by the power of software to solve real-world challenges. I specialize in building scalable, efficient solutions and thrive in collaborative environments.
 ## More about me:
-- Currently working at **Morgan Stanley** as a **Technology Associate**.
-- Former **Software Developer Intern** at **Amazon**.
+- Currently working at **Microsoft** as a **Software Engineer at Azure PostgreSQL**.
+- Formerly worked at **Amazon** and **Morgan Stanley**.
 - Qualified **ACM ICPC Regionals** in 2021
 - 💬 Would love to talk about **Different Tech**, **New ideas** and **Best coding practices** and ofcourse my **Amazing journey of Coding**.
 
